@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Скачать Медория</title>
+
+<script>
+const ios = "https://apps.apple.com/ru/app/%D0%BC%D0%B5%D0%B4%D0%BE%D1%80%D0%B8%D0%B0-%D0%B7%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D1%8C%D0%B5/id6745777723";
+const android = "https://play.google.com/store/apps/details?id=ru.medoria.app";
+
+window.onload = function () {
+    const ua = navigator.userAgent || navigator.vendor || window.opera;
+
+    if (/android/i.test(ua)) {
+        window.location.replace(android);
+    } else if (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) {
+        window.location.replace(ios);
+    }
+};
+</script>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+    background:#f5f7fa;
+}
+.box{
+    text-align:center;
+    background:white;
+    padding:40px;
+    border-radius:16px;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+a{
+    display:block;
+    margin:15px 0;
+    padding:14px;
+    text-decoration:none;
+    color:white;
+    background:#007AFF;
+    border-radius:10px;
+}
+a.android{
+    background:#34A853;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h2>Скачать приложение «Медория»</h2>
+
+<p>Если перенаправление не произошло автоматически:</p>
+
+<a href="https://apps.apple.com/ru/app/%D0%BC%D0%B5%D0%B4%D0%BE%D1%80%D0%B8%D0%B0-%D0%B7%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D1%8C%D0%B5/id6745777723">
+🍎 Скачать для iPhone
+</a>
+
+<a class="android" href="https://play.google.com/store/apps/details?id=ru.medoria.app">
+🤖 Скачать для Android
+</a>
+
+</div>
+
+</body>
+</html>
